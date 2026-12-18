@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <extensions><details><title lang="EN">Soundfield CAST Native</title></details><plugins>
-<plugin name="CastNative" version="0.2.0" minTarget="8.0" maxTarget="*" target="unix">
-<title lang="EN">C A S T . Native receiver</title><desc lang="EN">Developer Cast audio bridge; separate Linux helper and receiver required.</desc><category>tools</category><creator>Soundfield</creator>
-<url>https://github.com/MisterMartin01/CastNative/releases/download/v0.2.0/CastNative-0.2.0.zip</url><sha>3d1a93dbceefd15fd374955eb189c7dbd39b21a9</sha></plugin></plugins></extensions>
+<plugin name="CastNative" version="0.3.0" minTarget="8.0" maxTarget="*" target="unix">
+<title lang="EN">C A S T . Native receiver</title><desc lang="EN">Experimental Cast V2 and Open Screen bridge; separate Linux helper and receiver required.</desc><category>tools</category><creator>Soundfield</creator>
+<url>https://github.com/MisterMartin01/CastNative/releases/download/v0.3.0/CastNative-0.3.0.zip</url><sha>4711fa48327a26223b203ed3aa19c8e6384c02b9</sha></plugin></plugins></extensions>
