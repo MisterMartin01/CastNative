@@ -1,5 +1,1 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<extensions><details><title lang="EN">Soundfield CAST Native</title></details><plugins>
-<plugin name="CastNative" version="0.5.0" minTarget="8.0" maxTarget="*" target="unix">
-<title lang="EN">C A S T . Native receiver</title><desc lang="EN">Experimental direct-media Cast V2 receiver for Linux x86-64 with supervised startup and diagnostics. Not Google-certified.</desc><category>tools</category><creator>Soundfield</creator>
-<url>https://github.com/MisterMartin01/CastNative/releases/download/v0.5.0/CastNative-0.5.0.zip</url><sha>837b0f04a6fdc259c15119d1977e97ce7690e16a</sha></plugin></plugins></extensions>
+<extensions><details><title lang="EN">Soundfield CAST Native</title></details><plugins><plugin name="CastNative" version="0.5.1" minTarget="8.0" maxTarget="*"><title lang="EN">C A S T . Native</title><desc lang="EN">Linux x86-64 only. Experimental direct media receiver.</desc><category>tools</category><creator>Soundfield</creator><url>https://github.com/MisterMartin01/CastNative/releases/download/v0.5.1/CastNative-0.5.1.zip</url><sha>c2d92b4a7b3f29a14f8683c9f3f6eebff41b5686</sha></plugin></plugins></extensions>
